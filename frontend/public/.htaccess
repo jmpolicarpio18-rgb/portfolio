@@ -1,0 +1,45 @@
+Options -Indexes
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_URI} ^/api/ [NC]
+  RewriteRule ^ - [L]
+
+  RewriteRule ^products/?$ /services/ [R=301,L,NC]
+  RewriteRule ^our-products/?$ /services/ [R=301,L,NC]
+  RewriteRule ^projects(?:/.*)?$ /services/ [R=301,L,NC]
+  RewriteRule ^financial-statement/?$ / [R=301,L,NC]
+  RewriteRule ^disclosures/?$ / [R=301,L,NC]
+
+  RewriteRule ^about/$ /about [R=301,L,NC]
+  RewriteRule ^properties/$ /properties [R=301,L,NC]
+  RewriteRule ^calculator/$ /calculator [R=301,L,NC]
+  RewriteRule ^faqs/$ /faqs [R=301,L,NC]
+  RewriteRule ^contact/$ /contact [R=301,L,NC]
+  RewriteRule ^branches/$ /branches [R=301,L,NC]
+  RewriteRule ^admin/$ /admin [R=301,L,NC]
+  RewriteRule ^services$ /services/ [R=301,L,NC]
+
+  RewriteRule ^about/?$ about.html [L,NC]
+  RewriteRule ^services/?$ services.html [L,NC]
+  RewriteRule ^properties/?$ properties.html [L,NC]
+  RewriteRule ^calculator/?$ calculator.html [L,NC]
+  RewriteRule ^faqs/?$ faqs.html [L,NC]
+  RewriteRule ^contact/?$ contact.html [L,NC]
+  RewriteRule ^branches/?$ branches.html [L,NC]
+  RewriteRule ^admin/?$ admin.html [L,NC]
+
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+  RewriteRule ^ index.html [L]
+</IfModule>

@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0b1225;
+  --color-surface: rgba(11, 18, 37, 0.78);
+  --color-surface-muted: rgba(7, 10, 20, 0.72);
+  --color-border: rgba(215, 181, 109, 0.14);
+  --color-text: #f5f2ea;
+  --color-heading: #ffffff;
+  --color-muted: #c9bca6;
+  --color-muted-strong: #ebe0ce;
+  --color-accent: #d7b56d;
+  --color-warm: #b01f2b;
+  --shadow-soft: 0 25px 60px rgba(6, 10, 20, 0.45);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  background:
+    radial-gradient(circle at 14% 18%, rgba(79, 121, 196, 0.35), transparent 46%),
+    radial-gradient(circle at 78% 20%, rgba(193, 31, 53, 0.45), transparent 52%),
+    radial-gradient(circle at 18% 70%, rgba(215, 181, 109, 0.18), transparent 45%),
+    linear-gradient(160deg, #060a1c 0%, #0b1a38 32%, #16285a 52%, #3a0d1a 78%, #5a0b1d 100%);
+  color: var(--color-text);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+.interactive-backdrop {
+  --pointer-x: 50vw;
+  --pointer-y: 18vh;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.interactive-backdrop::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(32rem circle at var(--pointer-x) var(--pointer-y), rgba(215, 181, 109, 0.18), transparent 58%),
+    radial-gradient(26rem circle at calc(var(--pointer-x) + 8%) calc(var(--pointer-y) - 4%), rgba(79, 121, 196, 0.14), transparent 56%);
+  transition: background 220ms ease-out;
+}
+
+.interactive-backdrop__orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(10px);
+  opacity: 0.38;
+  animation: backdrop-float 18s ease-in-out infinite;
+}
+
+.interactive-backdrop__orb--blue {
+  top: 8%;
+  left: -6rem;
+  width: 24rem;
+  height: 24rem;
+  background: radial-gradient(circle, rgba(79, 121, 196, 0.82), transparent 72%);
+}
+
+.interactive-backdrop__orb--red {
+  right: -8rem;
+  top: 14%;
+  width: 28rem;
+  height: 28rem;
+  background: radial-gradient(circle, rgba(176, 31, 43, 0.82), transparent 72%);
+  animation-delay: 2.8s;
+}
+
+.interactive-backdrop__orb--gold {
+  bottom: -8rem;
+  left: 22%;
+  width: 24rem;
+  height: 24rem;
+  background: radial-gradient(circle, rgba(215, 181, 109, 0.58), transparent 72%);
+  animation-delay: 5.2s;
+}
+
+.interactive-backdrop__mesh {
+  position: absolute;
+  inset: -18% -12%;
+  opacity: 0.16;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 6.75rem 6.75rem;
+  mask-image: radial-gradient(circle at center, black 24%, transparent 84%);
+  transform: perspective(1400px) rotateX(72deg) translateY(26%);
+  transform-origin: center;
+}
+
+.interactive-backdrop__grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.32) 0 1px, transparent 1px),
+    radial-gradient(circle at 80% 35%, rgba(255, 255, 255, 0.28) 0 1px, transparent 1px),
+    radial-gradient(circle at 40% 70%, rgba(255, 255, 255, 0.26) 0 1px, transparent 1px),
+    radial-gradient(circle at 70% 80%, rgba(255, 255, 255, 0.24) 0 1px, transparent 1px);
+  background-size: 18rem 18rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+}
+
+a,
+button {
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+[id] {
+  scroll-margin-top: 6rem;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.section-eyebrow::before {
+  content: '';
+  width: 2.5rem;
+  height: 1px;
+  background: rgba(215, 181, 109, 0.55);
+}
+
+.primary-button,
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.9rem 1.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.primary-button {
+  background: var(--color-accent);
+  color: #1a1306;
+  box-shadow: 0 12px 24px rgba(215, 181, 109, 0.3);
+}
+
+.primary-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 28px rgba(215, 181, 109, 0.38);
+}
+
+.secondary-button {
+  border: 1px solid var(--color-border);
+  color: var(--color-heading);
+  background: rgba(7, 10, 20, 0.52);
+}
+
+.secondary-button:hover {
+  transform: translateY(-1px);
+  border-color: rgba(215, 181, 109, 0.34);
+}
+
+.section-fade-in {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 560ms ease,
+    transform 560ms ease;
+}
+
+.section-fade-in.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes backdrop-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, 1.25rem, 0) scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .section-fade-in,
+  .section-fade-in.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .interactive-backdrop__orb {
+    animation: none;
+  }
+
+  .interactive-backdrop::before {
+    transition: none;
+  }
+}

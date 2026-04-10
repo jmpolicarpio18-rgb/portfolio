@@ -1,0 +1,24 @@
+{
+  "name": "afc-sme-backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AFC SME one-deployment Express application",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node -e \"console.log('Frontend already bundled in ./public')\"",
+    "dev": "nodemon --watch index.js --watch email.js --watch loadEnv.js --watch data/properties.json --ext js,json --ignore data/uploads/** --ignore .env index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^5.2.1",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
