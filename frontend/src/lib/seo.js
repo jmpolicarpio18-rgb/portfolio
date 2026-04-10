@@ -1,8 +1,17 @@
 import { profile } from '../data/portfolio.js'
 
+const PROCESS_ENV = typeof process !== 'undefined' && process.env ? process.env : {}
+const IMPORT_META_ENV = typeof import.meta !== 'undefined' && import.meta.env ? import.meta.env : {}
+const VERCEL_PRODUCTION_URL = PROCESS_ENV.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${PROCESS_ENV.VERCEL_PROJECT_PRODUCTION_URL}`
+  : ''
+const VERCEL_DEPLOYMENT_URL = PROCESS_ENV.VERCEL_URL ? `https://${PROCESS_ENV.VERCEL_URL}` : ''
+
 const ENV_SITE_URL =
-  (typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.VITE_SITE_URL) ||
-  (typeof process !== 'undefined' && process.env && process.env.VITE_SITE_URL) ||
+  IMPORT_META_ENV.VITE_SITE_URL ||
+  PROCESS_ENV.VITE_SITE_URL ||
+  VERCEL_PRODUCTION_URL ||
+  VERCEL_DEPLOYMENT_URL ||
   'https://portfolio.local'
 
 const SITE_URL = ENV_SITE_URL.replace(/\/+$/, '')
