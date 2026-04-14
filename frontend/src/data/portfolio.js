@@ -1,12 +1,17 @@
 export const profile = {
   name: 'Jon Renzo Policarpio',
-  role: 'Software Developer / Tester',
+  role: 'Software Developer • QA • IT Operations',
   location: 'Cainta, Rizal, Philippines',
-  headline: 'Simple, useful websites and tools built for real business work.',
+  headline: 'I build reliable business websites, internal tools, and workflow systems teams can actually use.',
   summary:
-    'I create practical digital solutions that help teams work faster and more clearly. My recent work includes business websites, verification tools, redirect utilities, Power Platform automations, helpdesk apps, deployment workflows, and document process tools.',
+    'I work across development, QA, automation, and IT operations to turn real business processes into clearer digital workflows. My recent work includes public-facing websites, verification tools, redirect utilities, Power Platform apps, deployment workflows, and documentation-heavy internal initiatives.',
   intro:
-    'BS in Computer Engineering graduate with hands-on experience in software testing, IT hardware support, web-based system delivery, Power Platform solution deployment, and current IT supervision with project-management responsibilities.',
+    'Currently serving as IT Supervisor at AFC SME Finance while staying hands-on with delivery. I bring practical experience in web implementation, testing, support, documentation, rollout planning, and cross-team coordination.',
+  valueStatement:
+    'Best fit for teams that need someone who can build, test, document, and support the rollout of useful software.',
+  currentRole: 'IT Supervisor',
+  currentCompany: 'AFC SME Finance',
+  currentFocus: 'Documentation, rollout planning, internal coordination, and practical systems delivery.',
   phoneLabel: '+63 949 180 1719',
   phoneHref: 'tel:+639491801719',
   emailLabel: 'jmpolicarpio18@gmail.com',
@@ -14,27 +19,81 @@ export const profile = {
   secondaryPhoneLabel: '+63 963 369 0991',
   secondaryPhoneHref: 'tel:+639633690991',
   availability: 'Open to software development, QA, IT support, and internal tools roles.',
+  availabilityNote: 'Available for full-time roles, contract work, and project-based collaborations.',
 }
 
 export const quickFacts = [
   {
-    title: 'Development',
-    description: 'Builds straightforward websites and internal tools with clear structure and practical user flows.',
+    title: 'Frontend and website delivery',
+    description:
+      'Responsive websites, landing flows, and content structures designed to feel clear, trustworthy, and easy to act on.',
   },
   {
-    title: 'QA Mindset',
-    description: 'Brings testing discipline through functional, regression, integration, and documentation work.',
+    title: 'Internal tools and support workflows',
+    description:
+      'Verification flows, helpdesk apps, redirect utilities, trackers, and business-facing tools built around daily operations.',
   },
   {
-    title: 'Automation',
-    description: 'Builds workflow automations and deployment-ready solutions using Microsoft Power Platform tools.',
+    title: 'QA and testing discipline',
+    description:
+      'Functional, regression, integration, and documentation habits that help catch issues early and improve release readiness.',
+  },
+  {
+    title: 'Automation and rollout support',
+    description:
+      'Power Platform solutions, Microsoft tooling, deployment workflows, and implementation support for smoother internal adoption.',
   },
 ]
 
 export const projectHighlights = [
-  'Built live websites, internal workflow tools, and desktop utilities.',
-  'Combines software development, testing, IT support thinking, workflow automation, and internal project coordination.',
-  'Focuses on simple delivery instead of unnecessary complexity.',
+  'Hands-on across public websites, internal tools, support workflows, and deployment tasks.',
+  'Combines development, QA, documentation, IT support thinking, and rollout coordination in one profile.',
+  'Strong fit for employers who value practical delivery, initiative, and reliable follow-through.',
+]
+
+export const bestFitRoles = [
+  'Frontend Developer',
+  'Software QA / Tester',
+  'Internal Tools Builder',
+  'IT Systems and Implementation Support',
+]
+
+export const deliveryApproach = [
+  {
+    title: 'Start with workflow clarity',
+    description:
+      'I look at how people actually do the work first, then shape the interface or process around the real steps that matter.',
+  },
+  {
+    title: 'Build for easy adoption',
+    description:
+      'I prefer direct layouts, practical navigation, and simpler flows so teams can start using the solution without heavy training.',
+  },
+  {
+    title: 'Test and document along the way',
+    description:
+      'QA thinking, notes, trackers, and documentation stay close to the build so handoff and validation are easier later.',
+  },
+  {
+    title: 'Support rollout, not just release',
+    description:
+      'I can help with implementation planning, follow-through, and internal coordination so the work is actually used after launch.',
+  },
+]
+
+export const featuredSkills = [
+  { label: 'React', short: 'Re' },
+  { label: 'JavaScript', short: 'JS' },
+  { label: 'HTML/CSS', short: 'HC' },
+  { label: 'Tailwind CSS', short: 'TW' },
+  { label: 'Vite', short: 'Vi' },
+  { label: 'Supabase', short: 'Su' },
+  { label: 'Vercel', short: 'Vc' },
+  { label: 'Power Apps', short: 'PA' },
+  { label: 'Power Automate', short: 'PF' },
+  { label: 'QA Testing', short: 'QA' },
+  { label: 'Excel + VBA', short: 'XL' },
+  { label: 'Microsoft Lists', short: 'ML' },
 ]
 
 export const featuredProjects = [
@@ -42,82 +101,82 @@ export const featuredProjects = [
     category: 'Verification Tool',
     title: 'AFC SME Image Verification',
     summary:
-      'A web-based tool created to support image checking and verification workflows in a faster and more organized way.',
+      'Built a dedicated verification interface to help teams review captured images in a faster, more organized workflow.',
     stack: ['Camera capture', 'Verification workflow', 'Responsive UI'],
     href: 'https://afc-dev-src.github.io/Afcsme-Image-verification/',
-    linkLabel: 'Open project',
+    linkLabel: 'View live tool',
     highlights: [
-      'Built to make image review easier for day-to-day operations.',
-      'Uses a focused capture and review flow for checking and validation.',
-      'Designed as a practical utility instead of a heavy product experience.',
+      'Turned a repetitive validation task into a cleaner digital review process.',
+      'Focused the experience around capture, checking, and a straightforward decision flow.',
+      'Designed for daily operational use instead of a heavy or distracting interface.',
     ],
   },
   {
     category: 'Redirect Utility',
     title: 'Signature Redirect',
     summary:
-      'A lightweight redirect page that guides users to the correct signature-related destination without extra steps.',
+      'Created a lightweight landing utility that sends staff or users to the correct signature destination with minimal friction.',
     stack: ['Redirect logic', 'Landing page', 'Fast navigation'],
     href: 'https://afc-dev-src.github.io/signature.redirect/',
     linkLabel: 'Open project',
     highlights: [
-      'Made for quick access and less confusion in repeated workflows.',
-      'Keeps the interface minimal and focused on one action.',
-      'Useful when teams need a simple entry point to the right page.',
+      'Reduced confusion by giving repeated workflows one clear entry point.',
+      'Kept the interface intentionally minimal so the action is obvious right away.',
+      'Useful when a team needs speed, clarity, and low-maintenance implementation.',
     ],
   },
   {
     category: 'Company Website',
     title: 'AFC SME Website',
     summary:
-      'The public-facing company website I created for AFC SME to present services clearly and support online inquiries.',
+      'Designed and built the company website to explain services clearly, strengthen trust, and make inquiries easier to start.',
     stack: ['Responsive website', 'Content structure', 'Website delivery'],
     href: 'https://afcsme.com.ph',
     linkLabel: 'Visit website',
     highlights: [
-      'Structured the site around clarity, trust, and usability.',
-      'Focused on mobile-friendly presentation and simple content flow.',
-      'Built to support branding, service explanation, and contact discovery.',
+      'Structured the content around credibility, clarity, and usability.',
+      'Focused on mobile-friendly presentation and easier service discovery.',
+      'Built to support branding, explanation, and direct conversion through inquiries.',
     ],
   },
   {
     category: 'Internal Helpdesk',
     title: 'Power Apps Helpdesk',
     summary:
-      'An internal support tool for logging concerns, assigning ownership, and tracking request status in one place.',
+      'Created an internal helpdesk application for logging concerns, assigning ownership, and tracking status across support requests.',
     stack: ['Power Apps', 'Helpdesk workflow', 'Status tracking', 'Internal process support'],
     note: 'Private internal project',
     highlights: [
-      'Created around practical support and issue-handling needs.',
-      'Helps teams keep requests visible and organized.',
-      'Supports a cleaner process for follow-up and accountability.',
+      'Built around practical support handling instead of generic ticketing complexity.',
+      'Made requests easier to see, assign, and follow through.',
+      'Supported clearer ownership and accountability inside the workflow.',
     ],
   },
   {
     category: 'Power Platform Automation',
     title: 'Power Platform Automations and Deployments',
     summary:
-      'Built different automations and solution-based workflows using Power Platform tools for internal process improvement and more organized deployment.',
+      'Built Power Platform solutions and deployment-ready automations that improved internal workflow structure and reduced repetitive manual work.',
     stack: ['Power Apps', 'Power Automate', 'Dynamics 365', 'Solutions', 'Deployment pipelines'],
     note: 'Private internal solutions',
     highlights: [
-      'Created automations in Power Platform to reduce repetitive work and improve internal process flow.',
-      'Worked with Power Apps, Power Automate, and Dynamics-based processes for practical business use cases.',
-      'Packaged and managed solutions for cleaner deployment across environments.',
-      'Set up pipelines and deployment-ready solution handling to support more controlled releases.',
+      'Used Power Platform tools to remove repetitive manual tasks and improve internal flow.',
+      'Worked across Power Apps, Power Automate, and Dynamics-based processes for business use cases.',
+      'Packaged and managed solutions for cleaner deployment between environments.',
+      'Supported more controlled releases through pipelines and deployment-ready solution handling.',
     ],
   },
   {
     category: 'Desktop Utility',
     title: 'Converto',
     summary:
-      'A desktop file utility for converting PDFs, Office files, and images, plus merging files and adding PDF passwords.',
+      'Built a desktop utility that combines file conversion and PDF tasks into one practical workflow tool for day-to-day office use.',
     stack: ['PDF tools', 'File conversion', 'Desktop workflow'],
-    note: 'Preview based on the provided screenshot',
+    note: 'Private utility preview based on the available screenshot',
     highlights: [
-      'Converts PDF files into JPG images.',
-      'Merges PDFs or image files into a single PDF.',
-      'Supports Word, Excel, and PowerPoint to PDF plus password protection.',
+      'Brings several repetitive document tasks into one focused utility.',
+      'Handles PDF conversion, merging, image-to-PDF, and Office-to-PDF workflows.',
+      'Adds useful office features such as password protection for document handling.',
     ],
     terminalPreview: [
       'AFC SME TOOL',
@@ -140,7 +199,7 @@ export const itExperience = [
     location: 'Philippines',
     period: 'December 1, 2025 - Present',
     summary:
-      'Currently handling IT supervision with day-to-day work that is heavily project-management focused, including documentation, implementation planning, tracker creation, and internal process rollout.',
+      'Currently handling IT supervision with day-to-day work that is heavily project-management focused, including documentation, implementation planning, tracker creation, internal process rollout, and coordination across teams.',
     highlights: [
       'Creates IT documents, process references, and implementation materials for company-wide use.',
       'Acts as project manager for current internal IT initiatives by organizing tasks, priorities, timelines, and follow-through.',
@@ -205,7 +264,7 @@ export const education = {
 export const trainings = [
   {
     title: 'Oracle AI Fundamentals',
-    description: 'Training focused on AI basics, concepts, and practical use cases.',
+    description: 'Training focused on AI basics, concepts, and practical business use cases.',
   },
   {
     title: 'Testing and QA Training',
@@ -225,27 +284,27 @@ export const skillGroups = [
   },
   {
     title: 'Website and Frontend Delivery',
-    description: 'Skills used to ship public-facing sites and cleaner user flows across the AFC SME web work.',
-    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Responsive UI', 'Landing pages'],
+    description: 'Skills used to ship public-facing sites, clearer user flows, and more trustworthy web experiences.',
+    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS', 'Vite', 'Responsive UI', 'Landing pages'],
   },
   {
     title: 'Verification and QA',
-    description: 'Skills shaped by testing work and by building the image verification flow and review-heavy interfaces.',
+    description: 'Skills shaped by testing work and by building verification-heavy interfaces and review workflows.',
     skills: ['Manual testing', 'Regression testing', 'Functional testing', 'Integration testing', 'Test documentation', 'Selenium'],
   },
   {
     title: 'Workflow and Internal Tools',
-    description: 'Skills used to create redirect utilities, internal helpdesk flows, and Power Platform tools that reduce repetitive work.',
+    description: 'Skills used to create redirect utilities, internal helpdesk flows, and tools that reduce repetitive work.',
     skills: ['Power Apps', 'Helpdesk workflow', 'Verification flow', 'Redirect utilities', 'Process mapping', 'Status tracking'],
   },
   {
     title: 'Automation and Deployment',
-    description: 'Skills reflected in Power Platform and deployment work where automation, environment handling, and controlled releases are important.',
+    description: 'Skills reflected in Power Platform and deployment work where automation, environment handling, and controlled releases matter.',
     skills: ['Power Apps', 'Power Automate', 'Dynamics 365', 'Solution packaging', 'Deployment pipelines', 'Workflow automation'],
   },
   {
     title: 'AI and Developer Tools',
-    description: 'Tools I actively use during current work for research, drafting, coding support, deployment, and delivery.',
+    description: 'Tools I actively use for research, drafting, coding support, deployment, and practical execution.',
     skills: ['ChatGPT', 'Gemini', 'Llama', 'Cursor', 'VS Code', 'Supabase', 'Vercel', 'Hostinger'],
   },
   {
@@ -274,5 +333,9 @@ export const contactItems = [
   {
     label: 'Location',
     value: profile.location,
+  },
+  {
+    label: 'Availability',
+    value: profile.availabilityNote,
   },
 ]

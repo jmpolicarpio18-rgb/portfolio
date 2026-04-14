@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -14,7 +14,6 @@
   --color-muted: #c9bca6;
   --color-muted-strong: #ebe0ce;
   --color-accent: #d7b56d;
-  --color-warm: #b01f2b;
   --shadow-soft: 0 25px 60px rgba(6, 10, 20, 0.45);
 }
 
@@ -23,8 +22,9 @@ html {
 }
 
 body {
-  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
   min-height: 100vh;
+  overflow-x: hidden;
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
   background-color: var(--color-bg);
   background:
     radial-gradient(circle at 14% 18%, rgba(79, 121, 196, 0.35), transparent 46%),
@@ -33,7 +33,27 @@ body {
     linear-gradient(160deg, #060a1c 0%, #0b1a38 32%, #16285a 52%, #3a0d1a 78%, #5a0b1d 100%);
   color: var(--color-text);
   line-height: 1.5;
-  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Sora', 'Segoe UI', sans-serif;
+}
+
+a,
+button {
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+[id] {
+  scroll-margin-top: 6rem;
 }
 
 .interactive-backdrop {
@@ -115,26 +135,6 @@ body {
   background-size: 18rem 18rem;
 }
 
-h1,
-h2,
-h3,
-h4 {
-  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
-}
-
-a,
-button {
-  transition:
-    color 180ms ease,
-    background-color 180ms ease,
-    border-color 180ms ease,
-    transform 180ms ease;
-}
-
-[id] {
-  scroll-margin-top: 6rem;
-}
-
 .section-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -177,8 +177,8 @@ button {
 
 .secondary-button {
   border: 1px solid var(--color-border);
-  color: var(--color-heading);
   background: rgba(7, 10, 20, 0.52);
+  color: var(--color-heading);
 }
 
 .secondary-button:hover {

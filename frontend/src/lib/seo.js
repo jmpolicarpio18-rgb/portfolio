@@ -18,7 +18,7 @@ const SITE_URL = ENV_SITE_URL.replace(/\/+$/, '')
 const DEFAULT_OG_IMAGE_PATH = '/favicon.ico'
 const SITE_NAME = `${profile.name} Portfolio`
 const DESCRIPTION =
-  'Portfolio of Jon Renzo Policarpio, a software developer and tester building simple websites, internal tools, and practical business utilities.'
+  'Portfolio of Jon Renzo Policarpio, a software developer with QA and IT operations experience building business websites, internal tools, and workflow systems.'
 
 function toAbsoluteUrl(pathOrUrl) {
   if (!pathOrUrl) return SITE_URL
