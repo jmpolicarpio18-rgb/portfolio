@@ -1,5 +1,6 @@
 import ErrorBoundary from './components/ErrorBoundary'
 import Footer from './components/Footer'
+import FloatingContactModal from './components/FloatingContactModal'
 import Header from './components/Header'
 import InteractiveBackdrop from './components/InteractiveBackdrop'
 import PageSeo from './components/PageSeo'
@@ -19,6 +20,7 @@ export default function App() {
             <Home />
           </main>
         </ErrorBoundary>
+        <FloatingContactModal />
         <Footer />
       </div>
     </div>

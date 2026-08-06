@@ -18,7 +18,7 @@ const SITE_URL = ENV_SITE_URL.replace(/\/+$/, '')
 const DEFAULT_OG_IMAGE_PATH = '/favicon.ico'
 const SITE_NAME = `${profile.name} Portfolio`
 const DESCRIPTION =
-  'Portfolio of Jon Renzo Policarpio, a software developer with QA and IT operations experience building business websites, internal tools, and workflow systems.'
+  'Portfolio of Jon Renzo Policarpio, a Website Developer and IT Supervisor focused on business websites, internal tools, workflow improvement, QA, implementation, and support coordination.'
 
 function toAbsoluteUrl(pathOrUrl) {
   if (!pathOrUrl) return SITE_URL
@@ -32,7 +32,7 @@ export function getSeoConfig() {
 
   return {
     siteName: SITE_NAME,
-    title: `${profile.name} | ${profile.role}`,
+    title: 'Jon Renzo Policarpio | Website Developer & IT Supervisor',
     description: DESCRIPTION,
     canonicalUrl,
     imageUrl,

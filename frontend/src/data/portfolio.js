@@ -1,183 +1,144 @@
 export const profile = {
   name: 'Jon Renzo Policarpio',
-  role: 'Software Developer • QA • IT Operations',
+  role: 'Website Developer & IT Supervisor',
   location: 'Cainta, Rizal, Philippines',
-  headline: 'I build reliable business websites, internal tools, and workflow systems teams can actually use.',
-  summary:
-    'I work across development, QA, automation, and IT operations to turn real business processes into clearer digital workflows. My recent work includes public-facing websites, verification tools, redirect utilities, Power Platform apps, deployment workflows, and documentation-heavy internal initiatives.',
-  intro:
-    'Currently serving as IT Supervisor at AFC SME Finance while staying hands-on with delivery. I bring practical experience in web implementation, testing, support, documentation, rollout planning, and cross-team coordination.',
-  valueStatement:
-    'Best fit for teams that need someone who can build, test, document, and support the rollout of useful software.',
-  currentRole: 'IT Supervisor',
+  heroHeadline: 'I build websites and workflow tools that make business operations easier to run.',
+  heroParagraphs: [
+    'I’m Jon Renzo Policarpio, a hands-on Website Developer and IT Supervisor with 5+ years across web development, QA, support, implementation, and internal systems.',
+    'I focus on practical digital solutions: business websites, verification tools, helpdesk workflows, and supportable systems that reduce manual work and improve day-to-day operations.',
+  ],
+  currentRole: 'Website Developer & IT Supervisor',
   currentCompany: 'AFC SME Finance',
-  currentFocus: 'Documentation, rollout planning, internal coordination, and practical systems delivery.',
+  currentFocus: 'Websites, internal tools, QA, implementation support, and support coordination.',
   phoneLabel: '+63 949 180 1719',
   phoneHref: 'tel:+639491801719',
   emailLabel: 'jmpolicarpio18@gmail.com',
   emailHref: 'mailto:jmpolicarpio18@gmail.com',
   secondaryPhoneLabel: '+63 963 369 0991',
   secondaryPhoneHref: 'tel:+639633690991',
-  availability: 'Open to software development, QA, IT support, and internal tools roles.',
+  availability:
+    'Open to roles where I can contribute as a Website Developer & IT Supervisor or Business Systems Support professional.',
   availabilityNote: 'Available for full-time roles, contract work, and project-based collaborations.',
+  /** Place your PDF at frontend/public/resume.pdf for direct download */
+  resumePdfUrl: '/resume.pdf',
 }
 
-export const quickFacts = [
+export const credibilityPills = [
+  'Website Development',
+  'Internal Tools',
+  'QA & Implementation',
+  'Support Coordination',
+  'Workflow Improvement',
+]
+
+export const operatingFocus = [
   {
-    title: 'Frontend and website delivery',
-    description:
-      'Responsive websites, landing flows, and content structures designed to feel clear, trustworthy, and easy to act on.',
+    title: 'Web Development',
+    description: 'Responsive websites, landing pages, service pages, and maintainable front-end interfaces.',
   },
   {
-    title: 'Internal tools and support workflows',
-    description:
-      'Verification flows, helpdesk apps, redirect utilities, trackers, and business-facing tools built around daily operations.',
+    title: 'Internal Tools',
+    description: 'Business tools, verification workflows, support forms, dashboards, and utility pages.',
   },
   {
-    title: 'QA and testing discipline',
-    description:
-      'Functional, regression, integration, and documentation habits that help catch issues early and improve release readiness.',
+    title: 'Workflow Improvement',
+    description: 'Turning repeated manual steps into clearer tools, checklists, flows, or simple automation.',
   },
   {
-    title: 'Automation and rollout support',
-    description:
-      'Power Platform solutions, Microsoft tooling, deployment workflows, and implementation support for smoother internal adoption.',
+    title: 'QA & Implementation',
+    description: 'Testing releases, validating workflows, fixing issues, and supporting post-launch adoption.',
+  },
+  {
+    title: 'Documentation',
+    description: 'User guides, process notes, troubleshooting references, and handoff-ready documentation.',
+  },
+  {
+    title: 'Support Coordination',
+    description: 'Helping clarify issues, prioritize requests, support users, and improve handoffs.',
   },
 ]
 
 export const projectHighlights = [
-  'Hands-on across public websites, internal tools, support workflows, and deployment tasks.',
-  'Combines development, QA, documentation, IT support thinking, and rollout coordination in one profile.',
-  'Strong fit for employers who value practical delivery, initiative, and reliable follow-through.',
+  'Builds responsive websites, landing pages, and internal web tools.',
+  'Supports internal systems, QA, documentation, and user workflows.',
+  'Combines hands-on delivery with growing IT supervision.',
 ]
 
-export const bestFitRoles = [
-  'Frontend Developer',
-  'Software QA / Tester',
-  'Internal Tools Builder',
-  'IT Systems and Implementation Support',
-]
-
-export const deliveryApproach = [
+export const toolCategories = [
   {
-    title: 'Start with workflow clarity',
-    description:
-      'I look at how people actually do the work first, then shape the interface or process around the real steps that matter.',
+    title: 'Website Development',
+    items: ['HTML', 'CSS', 'JavaScript', 'React', 'Vue', 'Tailwind CSS', 'Bootstrap', 'Responsive design', 'GitHub Pages', 'Vercel'],
   },
   {
-    title: 'Build for easy adoption',
-    description:
-      'I prefer direct layouts, practical navigation, and simpler flows so teams can start using the solution without heavy training.',
+    title: 'Workflow & Business Tools',
+    items: ['Power Apps', 'Power Automate', 'Microsoft 365', 'Microsoft Lists', 'Excel', 'Google Sheets'],
   },
   {
-    title: 'Test and document along the way',
-    description:
-      'QA thinking, notes, trackers, and documentation stay close to the build so handoff and validation are easier later.',
+    title: 'QA & Delivery',
+    items: ['Manual testing', 'Regression testing', 'Test cases', 'Deployment checks', 'Bug tracking', 'User validation'],
   },
   {
-    title: 'Support rollout, not just release',
-    description:
-      'I can help with implementation planning, follow-through, and internal coordination so the work is actually used after launch.',
+    title: 'Support & Productivity',
+    items: ['Documentation', 'Issue triage', 'User support', 'GitHub', 'Cursor', 'ChatGPT', 'Asana', 'Slack', 'Figma', 'Canva'],
   },
-]
-
-export const featuredSkills = [
-  { label: 'React', short: 'Re' },
-  { label: 'JavaScript', short: 'JS' },
-  { label: 'HTML/CSS', short: 'HC' },
-  { label: 'Tailwind CSS', short: 'TW' },
-  { label: 'Vite', short: 'Vi' },
-  { label: 'Supabase', short: 'Su' },
-  { label: 'Vercel', short: 'Vc' },
-  { label: 'Power Apps', short: 'PA' },
-  { label: 'Power Automate', short: 'PF' },
-  { label: 'QA Testing', short: 'QA' },
-  { label: 'Excel + VBA', short: 'XL' },
-  { label: 'Microsoft Lists', short: 'ML' },
 ]
 
 export const featuredProjects = [
   {
+    category: 'Business Website',
+    title: 'AFC SME Website',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Responsive web design', 'Hosting/deployment support'],
+    href: 'https://afcsme.com.ph',
+    linkLabel: 'Visit Website',
+    note: '',
+    caseStudy: {
+      summary:
+        'A responsive company website built to improve AFC SME Finance’s online presence and service communication.',
+      whatBuilt:
+        'Structured pages, responsive layout, service content presentation, front-end implementation, and post-launch updates.',
+      myRole: 'Website developer, implementer, QA tester, maintainer.',
+      outcome: 'Improved online credibility and gave the business a clearer digital channel for clients and stakeholders.',
+    },
+  },
+  {
     category: 'Verification Tool',
     title: 'AFC SME Image Verification',
-    summary:
-      'Built a dedicated verification interface to help teams review captured images in a faster, more organized workflow.',
-    stack: ['Camera capture', 'Verification workflow', 'Responsive UI'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'Camera/upload handling', 'Responsive UI'],
     href: 'https://afc-dev-src.github.io/Afcsme-Image-verification/',
-    linkLabel: 'View live tool',
-    highlights: [
-      'Turned a repetitive validation task into a cleaner digital review process.',
-      'Focused the experience around capture, checking, and a straightforward decision flow.',
-      'Designed for daily operational use instead of a heavy or distracting interface.',
-    ],
+    linkLabel: 'View Live Tool',
+    note: '',
+    caseStudy: {
+      summary: 'A verification tool designed to make image checking more consistent, trackable, and easier for users.',
+      whatBuilt:
+        'Capture/upload flow, validation steps, responsive UI, and workflow support for verification handling.',
+      myRole: 'Developer, QA tester, deployment support, documentation, user support.',
+      outcome: 'Improved verification consistency and reduced manual follow-up.',
+    },
   },
   {
-    category: 'Redirect Utility',
-    title: 'Signature Redirect',
-    summary:
-      'Created a lightweight landing utility that sends staff or users to the correct signature destination with minimal friction.',
-    stack: ['Redirect logic', 'Landing page', 'Fast navigation'],
-    href: 'https://afc-dev-src.github.io/signature.redirect/',
-    linkLabel: 'Open project',
-    highlights: [
-      'Reduced confusion by giving repeated workflows one clear entry point.',
-      'Kept the interface intentionally minimal so the action is obvious right away.',
-      'Useful when a team needs speed, clarity, and low-maintenance implementation.',
-    ],
-  },
-  {
-    category: 'Company Website',
-    title: 'AFC SME Website',
-    summary:
-      'Designed and built the company website to explain services clearly, strengthen trust, and make inquiries easier to start.',
-    stack: ['Responsive website', 'Content structure', 'Website delivery'],
-    href: 'https://afcsme.com.ph',
-    linkLabel: 'Visit website',
-    highlights: [
-      'Structured the content around credibility, clarity, and usability.',
-      'Focused on mobile-friendly presentation and easier service discovery.',
-      'Built to support branding, explanation, and direct conversion through inquiries.',
-    ],
-  },
-  {
-    category: 'Internal Helpdesk',
+    category: 'Internal Workflow',
     title: 'Power Apps Helpdesk',
-    summary:
-      'Created an internal helpdesk application for logging concerns, assigning ownership, and tracking status across support requests.',
-    stack: ['Power Apps', 'Helpdesk workflow', 'Status tracking', 'Internal process support'],
-    note: 'Private internal project',
-    highlights: [
-      'Built around practical support handling instead of generic ticketing complexity.',
-      'Made requests easier to see, assign, and follow through.',
-      'Supported clearer ownership and accountability inside the workflow.',
-    ],
+    stack: ['Power Apps', 'Power Automate', 'Microsoft 365', 'Microsoft Lists'],
+    note: 'Private Internal Project',
+    caseStudy: {
+      summary: 'A helpdesk-style workflow for tracking support requests, ownership, status, and follow-up.',
+      whatBuilt: 'Request logging flow, assignment/status tracking, support categories, and follow-up process.',
+      myRole: 'Workflow builder, tester, support process improver.',
+      outcome: 'Created a foundation for cleaner support handling and better request visibility.',
+    },
   },
   {
-    category: 'Power Platform Automation',
-    title: 'Power Platform Automations and Deployments',
-    summary:
-      'Built Power Platform solutions and deployment-ready automations that improved internal workflow structure and reduced repetitive manual work.',
-    stack: ['Power Apps', 'Power Automate', 'Dynamics 365', 'Solutions', 'Deployment pipelines'],
-    note: 'Private internal solutions',
-    highlights: [
-      'Used Power Platform tools to remove repetitive manual tasks and improve internal flow.',
-      'Worked across Power Apps, Power Automate, and Dynamics-based processes for business use cases.',
-      'Packaged and managed solutions for cleaner deployment between environments.',
-      'Supported more controlled releases through pipelines and deployment-ready solution handling.',
-    ],
-  },
-  {
-    category: 'Desktop Utility',
+    category: 'Utility Tool',
     title: 'Converto',
-    summary:
-      'Built a desktop utility that combines file conversion and PDF tasks into one practical workflow tool for day-to-day office use.',
     stack: ['PDF tools', 'File conversion', 'Desktop workflow'],
-    note: 'Private utility preview based on the available screenshot',
-    highlights: [
-      'Brings several repetitive document tasks into one focused utility.',
-      'Handles PDF conversion, merging, image-to-PDF, and Office-to-PDF workflows.',
-      'Adds useful office features such as password protection for document handling.',
-    ],
+    note: 'Private Utility Preview',
+    caseStudy: {
+      summary: 'A utility concept for simplifying repeated PDF, image, and document conversion tasks.',
+      whatBuilt:
+        'Conversion workflow for PDF-to-image, PDF merge, image-to-PDF, Office-to-PDF, and PDF password handling.',
+      myRole: 'Developer, workflow designer, tester, maintainer.',
+      outcome: 'Reduced manual handling and made recurring file conversion tasks easier to execute.',
+    },
     terminalPreview: [
       'AFC SME TOOL',
       'CONVERTO',
@@ -190,24 +151,49 @@ export const featuredProjects = [
       '5) Add password to PDF file(s)',
     ],
   },
+  {
+    category: 'Web Utility',
+    title: 'Signature Redirect',
+    stack: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages'],
+    href: 'https://afc-dev-src.github.io/signature.redirect/',
+    linkLabel: 'Open Project',
+    note: '',
+    caseStudy: {
+      summary: 'A lightweight redirect utility that helps users access signature-related resources faster.',
+      whatBuilt: 'Simple redirect page, routing logic, and user-friendly access flow.',
+      myRole: 'Developer, tester, and implementation support.',
+      outcome: 'Improved usability for a small but recurring workflow.',
+    },
+  },
+  {
+    category: 'Internal Systems',
+    title: 'Private Workflow Improvements',
+    stack: ['Power Apps', 'Power Automate', 'Microsoft 365', 'Documentation', 'Deployment support'],
+    note: 'Private Internal Work',
+    caseStudy: {
+      summary:
+        'Internal workflow and deployment support work created to reduce repeated manual handling and improve consistency.',
+      whatBuilt: 'Workflow helpers, deployment support notes, environment support, and process documentation.',
+      myRole: 'Workflow tool builder, deployment support, documentation owner.',
+      outcome: 'Improved repeatability, maintainability, and handoff readiness.',
+    },
+  },
 ]
 
 export const itExperience = [
   {
-    role: 'IT Supervisor',
+    role: 'Website Developer & IT Supervisor',
     company: 'AFC SME Finance',
     location: 'Philippines',
     period: 'December 1, 2025 - Present',
-    summary:
-      'Currently handling IT supervision with day-to-day work that is heavily project-management focused, including documentation, implementation planning, tracker creation, internal process rollout, and coordination across teams.',
-    highlights: [
-      'Creates IT documents, process references, and implementation materials for company-wide use.',
-      'Acts as project manager for current internal IT initiatives by organizing tasks, priorities, timelines, and follow-through.',
-      'Sets up Microsoft Teams channels, collaboration spaces, and working structures that support team coordination.',
-      'Builds Microsoft Forms, automates form-related processes, and creates trackers using Microsoft Lists and related Microsoft tools.',
-      'Uses Excel, VBA macros, Planner, and Power Automate to support reporting, monitoring, and repetitive workflow automation.',
-      'Works with different AI tools such as ChatGPT, Gemini, Llama, Cursor, and VS Code-assisted workflows during execution and documentation tasks.',
-      'Uses tools and platforms such as Supabase, Vercel, and Hostinger as part of current web, deployment, and systems-related work.',
+    scope:
+      'Hands-on role covering business websites, internal tools, QA, implementation support, documentation, and IT support coordination for finance operations.',
+    keyContributions: [
+      'Built and maintained business websites, internal tools, verification workflows, reporting support, and support-related systems.',
+      'Translated business and user needs into practical web, system, and workflow improvements.',
+      'Supported QA, deployment checks, issue fixing, post-release updates, and user assistance.',
+      'Created documentation and support references for repeatable handling.',
+      'Continued building supervisory skills through prioritization, handoffs, reporting, and service improvement.',
     ],
   },
   {
@@ -215,16 +201,10 @@ export const itExperience = [
     company: 'WeServ Systems International / Fujitsu',
     location: 'Taguig, Philippines',
     period: 'Previous role',
-    summary:
-      'Handled structured QA work across planning, execution, documentation, and release support with focus on reliability and traceability.',
+    summary: 'Delivered manual QA across test planning, execution, documentation, and release support.',
     highlights: [
-      'Conducted test planning to support structured and repeatable testing across the assigned scope.',
-      'Created and managed test cases using UI documentation and requirement references.',
-      'Performed functional, regression, and integration testing to validate system behavior and module compatibility.',
-      'Executed test runs across multiple environments to support stable delivery and consistent validation.',
-      'Designed test cases aligned with software requirements, business rules, and client specifications.',
-      'Prepared detailed test documentation for traceability, audit readiness, and bug reporting.',
-      'Used testing tools such as TestNG-related workflows to help organize and run test activities.',
+      'Executed functional, regression, and integration testing.',
+      'Prepared test cases, defect reports, and release-ready QA notes.',
     ],
   },
   {
@@ -245,20 +225,15 @@ export const hardwareSupportExperience = {
   summary:
     'Provided phone and email support for hardware-related concerns, including routers, motherboards, and warranty workflows.',
   highlights: [
-    'Guided users through troubleshooting steps for networking and hardware products.',
-    'Handled return and warranty support with clear customer communication.',
-    'Worked in a support environment where accuracy, patience, and technical clarity mattered every day.',
+    'Guided users through troubleshooting for networking and hardware concerns.',
+    'Handled return and warranty processes with clear customer communication.',
   ],
 }
 
 export const education = {
   school: 'STI College Ortigas - Cainta',
   degree: 'BS in Computer Engineering',
-  details: [
-    'Course highlights: database management, networking, and programming fundamentals.',
-    'Final project: Automated Library System using C# and MySQL.',
-    'Internship: Network Engineer at ABS-CBN with signal testing, site surveys, and network reports.',
-  ],
+  details: ['Coursework in programming, networking, and database fundamentals.'],
 }
 
 export const trainings = [
@@ -273,44 +248,6 @@ export const trainings = [
   {
     title: 'Programming and Database Training',
     description: 'Java, Python, C#, MySQL, and foundational development skills used in school and project work.',
-  },
-]
-
-export const skillGroups = [
-  {
-    title: 'Microsoft and Operations Tools',
-    description: 'Skills used in current AFC SME Finance work for documentation, coordination, forms, trackers, and day-to-day internal operations.',
-    skills: ['Microsoft Teams', 'Microsoft Forms', 'Microsoft Lists', 'Planner', 'Excel', 'VBA Macros'],
-  },
-  {
-    title: 'Website and Frontend Delivery',
-    description: 'Skills used to ship public-facing sites, clearer user flows, and more trustworthy web experiences.',
-    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS', 'Vite', 'Responsive UI', 'Landing pages'],
-  },
-  {
-    title: 'Verification and QA',
-    description: 'Skills shaped by testing work and by building verification-heavy interfaces and review workflows.',
-    skills: ['Manual testing', 'Regression testing', 'Functional testing', 'Integration testing', 'Test documentation', 'Selenium'],
-  },
-  {
-    title: 'Workflow and Internal Tools',
-    description: 'Skills used to create redirect utilities, internal helpdesk flows, and tools that reduce repetitive work.',
-    skills: ['Power Apps', 'Helpdesk workflow', 'Verification flow', 'Redirect utilities', 'Process mapping', 'Status tracking'],
-  },
-  {
-    title: 'Automation and Deployment',
-    description: 'Skills reflected in Power Platform and deployment work where automation, environment handling, and controlled releases matter.',
-    skills: ['Power Apps', 'Power Automate', 'Dynamics 365', 'Solution packaging', 'Deployment pipelines', 'Workflow automation'],
-  },
-  {
-    title: 'AI and Developer Tools',
-    description: 'Tools I actively use for research, drafting, coding support, deployment, and practical execution.',
-    skills: ['ChatGPT', 'Gemini', 'Llama', 'Cursor', 'VS Code', 'Supabase', 'Vercel', 'Hostinger'],
-  },
-  {
-    title: 'Document and Support Utilities',
-    description: 'Skills reflected in Converto and in support work where troubleshooting, file handling, and clear guidance matter.',
-    skills: ['PDF conversion', 'File merging', 'Office-to-PDF flow', 'Password protection', 'IT support', 'Hardware troubleshooting'],
   },
 ]
 
