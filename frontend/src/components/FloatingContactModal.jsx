@@ -11,14 +11,14 @@ const LINKS = [
   },
   {
     label: 'GitHub',
-    href: 'https://github.com/YOUR-GITHUB-USERNAME',
+    href: 'https://github.com/jmpolicarpio18-rgb',
     external: true,
     icon: 'github',
     className: 'floating-contact-orbit__item--github',
   },
   {
     label: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME',
+    href: 'https://www.linkedin.com/in/jon-renzo-policarpio-771323284/',
     external: true,
     icon: 'linkedin',
     className: 'floating-contact-orbit__item--linkedin',
